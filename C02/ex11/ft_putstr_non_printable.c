@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putstr_non_printable.c                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: irabelo <irabelo@student.42.fr>            +#+  +:+       +#+        */
+/*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/23 10:51:48 by irabelo           #+#    #+#             */
-/*   Updated: 2026/07/23 13:48:01 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/11/29 00:05:16 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <unistd.h>
+#include <unistd.h>
 
 void	ft_putchar(char c)
 {
@@ -39,9 +39,3 @@ void	ft_putstr_non_printable(char *str)
 		i++;
 	}
 }
-
-/* int	main(void)
-{
-	ft_putstr_non_printable("Hello\nHow are you?");
-	return (0);
-} */
